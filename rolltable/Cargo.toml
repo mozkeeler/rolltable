@@ -1,0 +1,12 @@
+[package]
+name = "rolltable"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+quote = "1"
+rand = "0.8"
+syn = { version = "2", features = ["extra-traits"] }
+
+[lib]
+proc-macro = true
